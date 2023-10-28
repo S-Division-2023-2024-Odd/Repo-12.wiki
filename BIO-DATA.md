@@ -52,6 +52,6 @@ IMAGE|            |
 EMAIL|01fe23bec350@kletech.ac.in|
 INTERESTS|PLAYING CRICKET|
 SPECIAL SKILL||
-GITHUB||
+GITHUB|https://github.com/KartikSiddaramayyaHiremath|
 LINKEDIN||
 
