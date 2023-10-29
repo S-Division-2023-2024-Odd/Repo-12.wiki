@@ -11,8 +11,8 @@ LINKEDIN|https://www.linkedin.com/in/kaushik-kulkarni-606399298/?lipi=urn%3Ali%3
 
 IMAGE|              |
 |----|--------------|
-|NAME|SWAROOP NAIK|
-ADDRESS|NARAYAN GURU NAGARA,SIRSI|
+|NAME|SWAROOP PRAKASH NAIK|
+ADDRESS|NARAYANAGURU NAGARA,SIRSI|
 EMAIL|01fe23bec345@kletech.ac.in|
 INTERESTS|DRAWING|
 SPECIAL SKILL||
