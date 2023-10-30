@@ -1,5 +1,5 @@
 # morphological chart
-|FUNCTIONS|MODE 1|MODE 2|MODE 3|MODE4|
+|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|-----|
 |CHECK PAPER AVAILIBILITY|![download](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/2dbc0346-a877-44e3-a9ba-5c0ec2f61d49)IR SENSOR|![download](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/5ac7d827-30be-4f8b-bc4f-040d77277086) PROXIMITY SENSOR|![download](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/6cbd8ee6-cf30-4932-be6f-772ac5be08f7) ULTRASONIC SENSOR|![download](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/da4e062d-80ae-46c0-81f0-e33f7b4ca3fb) PHOTOELECTRIC SENSOR|
 |indicator|![images](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/1cfb1d25-449e-4381-ba4c-27d57f976251)LED INDICATOR|![download](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/358ebbcc-7975-4dd6-a9a1-bc8b0aa39bd6) BUZZER|![download](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/55893205-0821-47cc-8b98-483fda693a83) LCD INDICATOR|
