@@ -17,3 +17,11 @@
  
 
 ![WhatsApp Image 2023-10-31 at 11 24 31_6acd97ba](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/22d8284b-d039-4930-ba20-136fb3899d0c)
+
+
+
+
+## 2.4 SUB SYSTEMS IDENTIFIED
+1.Initialize 
+2.Printing process
+3.Indication
