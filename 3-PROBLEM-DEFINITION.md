@@ -42,11 +42,11 @@
 |3|It should be eco friendly|
 |4|It should be light weight|
 
-## problem defination 1.1
-design a portable compact ecofriendly light weight printing machine
+## 1.1 Problem defination 
+Design a portable compact ecofriendly light weight printing machine
 
 ##  1.4 IDENTIFY OF CONSTRAINTS
-|srno |CONSTRAINTS|
+|SR NO |CONSTRAINTS|
 |-----|-----------|
 |1|IT SHOULD BE LESS THAN 2'*2'*2' IN DIMENSION|
 |2|IT SHOULD STORE blue/black COLOURS |
@@ -54,7 +54,7 @@ design a portable compact ecofriendly light weight printing machine
 |4|IT  SHOULD BE LESS THAN 3 KGS|
 |5|IT SHOULD HAVE CAPACITY TO STORE MORE THAN 50 SHEETS|
 
-## problem definition 1.2
+## 1.2 Problem definition
 Design a machine that should be portable, compact, eco-friendly and light weight which is2'*2'*2' feet in dimension and should store blue ink and price should be less than RS.5000 and its weights should be less than 3kgs
 and it should store around 50 papers 
 
@@ -66,6 +66,6 @@ and it should store around 50 papers
 |3|PRINT THE PAGE | It should be eco friendly|
 |4|DETECT AND ACCEPT THE PAGE | It should be light weight|
  
-##  PROBLEM DEFINATION 1.3
+## 1.3 PROBLEM DEFINATION
 Design a portable printing machine which should be semiautomatic ,ecofriendly ,compact. The machine should be of dimensions less than 2*'2*'2 feet ,colour of the ink used should be blue with weight of around 3kg and should cost Rs.5000. The machine should give one print at once on the papers as well as on the bags,it should have an option to refill the ink with linear mechanism and should have an indication.
 
