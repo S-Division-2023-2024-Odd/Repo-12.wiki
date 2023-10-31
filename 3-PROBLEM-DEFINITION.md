@@ -55,7 +55,7 @@ design a portable compact ecofriendly light weight printing machine
 |5|IT SHOULD HAVE CAPACITY TO STORE MORE THAN 50 SHEETS|
 
 ## problem definition 1.2
-design a machine which is2*2*2 feet in dimension and should store blue ink and price shloud be less than RS.5000 and its weights should be less than 3kgs
+Design a machine that should be portable, compact, eco-friendly and light weight which is2'*2'*2' feet in dimension and should store blue ink and price shloud be less than RS.5000 and its weights should be less than 3kgs
 and it should store around  papers 
 
 ## 1.5 ESTABLISH FUNCTIONS
