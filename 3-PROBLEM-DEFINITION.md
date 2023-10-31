@@ -55,17 +55,17 @@ design a portable compact ecofriendly light weight printing machine
 |5|IT SHOULD HAVE CAPACITY TO STORE MORE THAN 50 SHEETS|
 
 ## problem definition 1.2
-Design a machine that should be portable, compact, eco-friendly and light weight which is2'*2'*2' feet in dimension and should store blue ink and price shloud be less than RS.5000 and its weights should be less than 3kgs
-and it should store around  papers 
+Design a machine that should be portable, compact, eco-friendly and light weight which is2'*2'*2' feet in dimension and should store blue ink and price should be less than RS.5000 and its weights should be less than 3kgs
+and it should store around 50 papers 
 
 ## 1.5 ESTABLISH FUNCTIONS
-|SR NO|  FUNCTIONS|| OBJECTIVES |
+|SR NO|  FUNCTIONS | OBJECTIVES |
 |-----|------------|------------|
-|1|SEMI AUTOMATIC| Machine should be portable |
-|2|ALERT|It should be compact|
-|3|PRINT THE PAGE |It should be eco friendly|
-|4|DETECT AND ACCEPT THE PAGE |It should be light weight|
+|1|SEMI AUTOMATIC | Machine should be portable |
+|2|ALERT| It should be compact|
+|3|PRINT THE PAGE | It should be eco friendly|
+|4|DETECT AND ACCEPT THE PAGE | It should be light weight|
  
 ##  PROBLEM DEFINATION 1.3
-Design a portable printing machine which should be semiautomatic. The machine should be of dimensions less than 2*2*2 feet ,colour of the ink used should be blue with weight of around 3kg and should cost Rs.5000. The machine should give one print at once on the papers as well as on the bags,it should have an option to refill the ink with linear mechanism and should have an indication.
+Design a portable printing machine which should be semiautomatic ,ecofriendly ,compact. The machine should be of dimensions less than 2*'2*'2 feet ,colour of the ink used should be blue with weight of around 3kg and should cost Rs.5000. The machine should give one print at once on the papers as well as on the bags,it should have an option to refill the ink with linear mechanism and should have an indication.
 
