@@ -22,6 +22,6 @@
 
 
 ## 2.4 SUB SYSTEMS IDENTIFIED
-1.Initialize 
-2.Printing process
-3.Indication
+1. INITIALIZE
+2. PRINTING PROCESS
+3. INDICATION
