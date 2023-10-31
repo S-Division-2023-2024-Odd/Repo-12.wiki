@@ -12,12 +12,11 @@
 |9|Release the paper|
 |10|Indicate process completion|
 ## 2.2 FUNCTION TREE
-![Organization Structure Chart Infographic Graph](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/478ef7cb-5422-4c64-9b99-94f8f8b3833c)
+![WhatsApp Image 2023-10-31 at 16 31 03_fcf46bd7](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/87d4030e-5020-4147-a28b-bdd5a17f8ef7)
+
 ## 2.3 FUNCTION CLUSTERING
  
-
-![WhatsApp Image 2023-10-31 at 11 24 31_6acd97ba](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/22d8284b-d039-4930-ba20-136fb3899d0c)
-
+![WhatsApp Image 2023-10-31 at 16 40 50_26967b63](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/2b46b95c-d82b-4216-9f60-9bc33feee3ff)
 
 
 
