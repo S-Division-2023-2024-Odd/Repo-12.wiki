@@ -4,6 +4,9 @@ A Printer is a hardware output device that is used to generate hard copy and pri
 
 ## EVOLUTION OF PRINTERS
 ![32](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147700932/775ba836-2eeb-4ad9-9ad9-6cddd50cfdad)
+
 ![download](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147700932/035f537d-b474-49cb-bf8e-0509ccd48f04)
+
 ![download](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147700932/42c5a506-3751-4bba-b996-18cf3698f599)
+
 ![download](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147700932/3fe0a969-a198-4f9b-b615-2ab1ea2eecab)
