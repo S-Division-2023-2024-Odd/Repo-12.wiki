@@ -5,6 +5,8 @@
 ![WhatsApp Image 2023-11-21 at 10 11 51_2023c4d7](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/49159a1a-db66-4e96-9c10-7eb5b702c91c)
 ![WhatsApp Image 2023-11-21 at 10 11 52_d1f50386](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/6d1caa66-b7b3-421b-bc0b-f79c35e0cc54)
 ![WhatsApp Image 2023-11-21 at 10 11 54_fed8b3da](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/3a5ffe3e-07ca-41e8-9f78-b6309dcb8214)
+# 3 3D MODEL
+![IMG-20231121-WA0052](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/86f4acb1-53b0-4853-bb54-11d5acb8b78f)
 
 # CIRCUIT DIAGRAM
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/63e6422c-674c-42f7-880a-ace200f284d2)
