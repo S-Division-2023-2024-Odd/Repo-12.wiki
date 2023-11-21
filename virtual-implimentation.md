@@ -1,2 +1,7 @@
 # 2D MODEL
 ![printer 2d](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147499866/8d0ae28c-8abb-413d-95a5-3a634014c3d6)
+![WhatsApp Image 2023-11-21 at 10 11 48_9182b448](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/d81caed5-c803-446e-af9b-8da169c677a8)
+![WhatsApp Image 2023-11-21 at 10 11 49_48697c99](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/212b7dbe-8362-4e4c-b29f-7e0860801ad4)
+![WhatsApp Image 2023-11-21 at 10 11 51_2023c4d7](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/49159a1a-db66-4e96-9c10-7eb5b702c91c)
+![WhatsApp Image 2023-11-21 at 10 11 52_d1f50386](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/6d1caa66-b7b3-421b-bc0b-f79c35e0cc54)
+![WhatsApp Image 2023-11-21 at 10 11 54_fed8b3da](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/3a5ffe3e-07ca-41e8-9f78-b6309dcb8214)
