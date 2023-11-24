@@ -12,6 +12,13 @@
 ![WhatsApp Image 2023-11-21 at 14 01 14_d4679751](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/2f5c850c-4949-4ec6-a2a9-503c2f2d6965)
 ![WhatsApp Image 2023-11-21 at 13 53 03_fcf96fc9](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/08bc2252-f56a-4bdd-bf9d-53eb4d2e4ee8)
 
+# 3D ASSEMBLED DESIGN
+![WhatsApp Image 2023-11-24 at 11 05 31_1f4ac369](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/fd599397-7ec9-4fbd-9321-15c7aaefd15c)
+![WhatsApp Image 2023-11-24 at 11 05 31_a4227114](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/8a03b2c2-33d5-4184-a631-70ff56ad1344)
+![WhatsApp Image 2023-11-24 at 11 05 31_74c4691a](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/c359f5e0-6d84-4d8d-9169-c3f00c1de1d4)
+![WhatsApp Image 2023-11-24 at 11 05 31_e85834ed](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/d3dcd712-254a-48d0-9d4e-16975f6b80f0)
+
+
 # FLOW CHART
 ![WhatsApp Image 2023-11-21 at 10 00 25_14ca2827](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/3aead8c3-c673-4ac0-a910-c6b14bf75ffa)
  
