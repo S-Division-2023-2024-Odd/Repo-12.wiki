@@ -29,9 +29,8 @@
 |Connecter wire|-|1 each|YES|
 |Ink Pad|-|1|YES|
 |Jumper wire|male to male,female to male,female to female|1 YES|pack|YES|
-|Servo motor|-|2|YES|
 |Nylon roder|-|1|YES|
-|DC motor|-|1|YES|
+|DC motor|-|3|YES|
 |Nuts|-|  |  |NA|
 |Bolts|-|   |    |NA|
 |Acrylic sheet|2ft*2ft|1|Laser cutting and bending|
