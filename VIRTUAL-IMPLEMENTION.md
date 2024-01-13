@@ -17,7 +17,8 @@
  
 
 # CIRCUIT DIAGRAM
-![image](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/54e8b33c-dc39-417f-a15f-c853d33c42e3)
+![Screenshot (63)](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/cbea45d4-2c2e-4505-801f-ff07b3f85ced)
+
 
 
 #BILL OF MATERIALS
