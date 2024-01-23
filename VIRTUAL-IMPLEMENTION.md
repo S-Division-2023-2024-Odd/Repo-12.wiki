@@ -13,7 +13,8 @@
 
 
 # FLOW CHART
-![WhatsApp Image 2023-11-21 at 10 00 25_14ca2827](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147510648/3aead8c3-c673-4ac0-a910-c6b14bf75ffa)
+![Screenshot 2024-01-23 222631](https://github.com/S-Division-2023-2024-Odd/Repo-12/assets/147541588/8cc5bac8-d418-47da-a110-585798ca6b15)
+
  
 
 # CIRCUIT DIAGRAM
