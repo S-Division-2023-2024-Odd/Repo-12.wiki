@@ -1,4 +1,4 @@
-## DC Motor Selection
+### ## DC Motor Selection
 
 # Torque = F*r 
 # Where , F = force r = radius
