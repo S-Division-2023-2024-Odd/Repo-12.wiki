@@ -31,8 +31,8 @@
 #  DC motor 2 = 3.5 rpm
 #  DC motor 3 = 200 rpm
 
-#Current through 3.5 rpm DC motors is 70 mA.
-#Current through 200 rpm DC motors is 300 mA.
+# Current through 3.5 rpm DC motors is 70 mA.
+# Current through 200 rpm DC motors is 300 mA.
 
 # For all three motors by combining current we get almost 400 mA of current. So we need 12V Adapter.
 
